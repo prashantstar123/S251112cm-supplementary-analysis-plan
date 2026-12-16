@@ -10,4 +10,6 @@ The full settings, tests and rules of interpretation are fixed in a file to be p
 
 Code and results of arXiv:2612.24744: https://doi.org/10.5281/zenodo.25244638
 
+Version 1.1 (16 December 2026) clarifies the wording of version 1.0, published here on 16 December 2026 at 15:31:02 UTC; no analysis, number or rule was changed. Version 1.0 remains available as release v1.0.
+
 © 2026 Prashant Thakur. Licensed under CC BY 4.0.
